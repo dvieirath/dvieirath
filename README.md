@@ -3,7 +3,7 @@
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvieirath/)
 
 
-![dvieirath GitHub stats](https://github-readme-stats.vercel.app/api?username=dvieirath&show_icons=true&theme=dark)
+![dvieirath GitHub stats](https://github-readme-stats.vercel.app/api?username=dvieirath&show_icons=true&theme=radical)
 
 ## Tecnologias que eu utilizo no meu dia a dia
 
